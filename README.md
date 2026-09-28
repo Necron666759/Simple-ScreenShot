@@ -112,6 +112,13 @@ a file, since slurp already provides its own selection UI).
 Implementation is in `src/region_overlay.py` and
 `capture.capture_region()`.
 
+## License
+
+Simple-ScreenShot is free and open-source software licensed under
+the GNU General Public License v3.0 or later.
+
+See the [LICENSE](LICENSE) file for the full license text.
+
 <p align="center">
   <img src="ScreenShots/simple-screenshot_00.png" width="50%">
 </p>
